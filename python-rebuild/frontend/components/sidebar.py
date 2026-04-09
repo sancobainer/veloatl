@@ -12,28 +12,19 @@ ROUTE_COLORS = {
 def render_explore_sidebar(routes: list) -> tuple:
     """Returns (selected_route dict | None, layer_dict)."""
 
-    st.markdown('<p class="section-label">LAYERS</p>', unsafe_allow_html=True)
-    col1, col2 = st.columns(2)
-    with col1:
-        show_beltline   = st.checkbox("▬ BeltLine",      value=True, key="layer_beltline")
-        show_bike_lanes = st.checkbox("▬ Bike Lanes",    value=True, key="layer_bike_lanes")
-    with col2:
-        show_pathway    = st.checkbox("╌ Pathways",      value=True, key="layer_pathway")
-        show_backroads  = st.checkbox("╌ Backroads",     value=True, key="layer_backroads")
-
     st.markdown("""
-    <div style="font-size:.62rem;color:#8aab98;padding:2px 0 6px 4px;display:flex;gap:10px;flex-wrap:wrap">
+    <div style="font-size:.62rem;color:#8aab98;padding:2px 0 8px 4px;display:flex;gap:10px;flex-wrap:wrap">
       <span style="color:#00ff88">▬ BeltLine</span>
       <span style="color:#00ff88">╌ Pathways</span>
       <span style="color:#ffb700">▬ Bike Lanes</span>
       <span style="color:#ffb700">╌ Backroads</span>
     </div>
+    <p style="font-size:.6rem;color:#5a7a68;padding-bottom:6px">
+      Toggle layers using the control panel on the map ↗
+    </p>
     """, unsafe_allow_html=True)
 
-    layers = dict(
-        beltline=show_beltline, pathway=show_pathway,
-        bike_lanes=show_bike_lanes, backroads=show_backroads,
-    )
+    layers = dict(beltline=True, pathway=True, bike_lanes=True, backroads=True)
     st.markdown("---")
 
     st.markdown('<p class="section-label">CURATED ROUTES</p>', unsafe_allow_html=True)

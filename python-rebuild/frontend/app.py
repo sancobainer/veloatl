@@ -111,20 +111,14 @@ else:
     issues_for_map = []
     active_route   = st.session_state.get("selected_route")
 
-show_beltline   = st.session_state.get("layer_beltline",   True)
-show_pathway    = st.session_state.get("layer_pathway",    True)
-show_bike_lanes = st.session_state.get("layer_bike_lanes", True)
-show_backroads  = st.session_state.get("layer_backroads",  True)
-
 # ── Data loading ───────────────────────────────────────────────────────────
 with st.spinner("Fetching bike lanes…"):
-    need_arc = show_beltline or show_pathway or show_bike_lanes
-    bike_lanes_data = get_bike_lanes() if need_arc else {"type": "FeatureCollection", "features": []}
+    bike_lanes_data = get_bike_lanes()
 n_lanes = len(bike_lanes_data.get("features", []))
 print(f"[VELO] app: bike_lanes_data has {n_lanes} features", flush=True)
 
 with st.spinner("Fetching backroads…"):
-    backroads_data = get_backroads() if show_backroads else {"type": "FeatureCollection", "features": []}
+    backroads_data = get_backroads()
 n_roads = len(backroads_data.get("features", []))
 print(f"[VELO] app: backroads_data has {n_roads} features", flush=True)
 
@@ -150,16 +144,12 @@ if do_debug:
         st.json(road_result)
 
 render_map(
-    issues          = issues_for_map,
-    active_route    = active_route,
-    bike_lanes      = bike_lanes_data,
-    backroads       = backroads_data,
-    show_beltline   = show_beltline,
-    show_pathway    = show_pathway,
-    show_bike_lanes = show_bike_lanes,
-    show_backroads  = show_backroads,
-    show_issues     = is_civic,
-    height          = 700,
+    issues       = issues_for_map,
+    active_route = active_route,
+    bike_lanes   = bike_lanes_data,
+    backroads    = backroads_data,
+    show_issues  = is_civic,
+    height       = 700,
 )
 
 # ── Footer attribution ─────────────────────────────────────────────────────
