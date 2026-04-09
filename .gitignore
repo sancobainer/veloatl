@@ -1,0 +1,16 @@
+.claude
+/js-build/**/node_modules/
+/js-build/.env
+/js-build/package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+*.sqlite3
+
+# Environment
+.env

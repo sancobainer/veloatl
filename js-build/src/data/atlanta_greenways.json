@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Freedom Park Trail", "surface": "paved", "type": "greenway" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.3643, 33.7490],
+          [-84.3610, 33.7510],
+          [-84.3575, 33.7530],
+          [-84.3540, 33.7548],
+          [-84.3505, 33.7560],
+          [-84.3470, 33.7568]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "PATH400 Greenway", "surface": "paved", "type": "greenway" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.3820, 33.7785],
+          [-84.3818, 33.7840],
+          [-84.3815, 33.7900],
+          [-84.3812, 33.7960],
+          [-84.3810, 33.8020],
+          [-84.3808, 33.8080],
+          [-84.3806, 33.8130]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Proctor Creek Greenway", "surface": "paved", "type": "greenway" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.4500, 33.7650],
+          [-84.4450, 33.7640],
+          [-84.4400, 33.7630],
+          [-84.4350, 33.7615],
+          [-84.4300, 33.7595],
+          [-84.4250, 33.7570],
+          [-84.4200, 33.7545],
+          [-84.4155, 33.7520],
+          [-84.4120, 33.7490]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "South River Trail", "surface": "natural", "type": "greenway" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.3300, 33.7050],
+          [-84.3250, 33.7030],
+          [-84.3200, 33.7010],
+          [-84.3150, 33.6990],
+          [-84.3100, 33.6970],
+          [-84.3050, 33.6950]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Peachtree Creek Greenway", "surface": "paved", "type": "greenway" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.3820, 33.7785],
+          [-84.3780, 33.7820],
+          [-84.3740, 33.7855],
+          [-84.3700, 33.7890],
+          [-84.3660, 33.7920],
+          [-84.3620, 33.7945]
+        ]
+      }
+    }
+  ]
+}
